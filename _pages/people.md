@@ -111,6 +111,15 @@ profiles:
       github_username: V-Roman-V
 
   - role: PhD
+    name: Nghiem Tuong Diep
+    image: people/nghiemdiep.jpg
+    position: PhD Student<br>BSc, University of Science - VNUHCM
+    social:
+      email: nghiem.diep@mbzuai.ac.ae
+      scholar_userid: 3YPTp-gAAAAJ
+      github_username: nghiemkythu
+
+  - role: PhD
     name: Lei Cheng
     profile_url: https://rcl-group.github.io/authors/lei-cheng/
     image: people/leicheng.png
