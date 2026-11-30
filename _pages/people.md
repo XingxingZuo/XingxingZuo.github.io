@@ -88,19 +88,6 @@ profiles:
       github_username: micdz
 
   - role: PhD
-    name: Haoran Zhang
-    profile_url: https://rcl-group.github.io/authors/haoran-zhang/
-    image: people/haoranzhang.jpg
-    image_position: center top
-    position: PhD Student<br>MSc, University of Michigan
-    social:
-      email: Haoran.Zhang@mbzuai.ac.ae
-      website: https://haoranzhangumich.github.io/
-      scholar_userid: BrA5fjoAAAAJ
-      github_username: HaoranZhangumich
-      linkedin_username: haoran-zhang-6556b1251
-
-  - role: PhD
     name: Roman Voronov
     profile_url: https://rcl-group.github.io/authors/roman-voronov/
     image: people/romanvoronov.jpg
@@ -223,5 +210,4 @@ profiles:
 | Dongyue Lu | M.Sc., TUM | 2022.09 – 2023.05 |
 | Zhijie Ye | M.Sc., TUM | 2021.12 – 2022.08 |
 | Jingyuan Ma | M.Sc., ETH Zurich | 2020.02 – 2020.08 |
-
 
