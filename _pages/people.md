@@ -124,23 +124,15 @@ profiles:
     social:
       email: chenru.wen@mbzuai.ac.ae
 
-  # - role: MSc
-  #   name: Haokai Ding
-  #   profile_url: https://rcl-group.github.io/authors/haokai-ding/
-  #   image: people/haokaiding.png
-  #   position: MSc Student<br>Co-sup. with Prof. Yoshihiko Nakamura<br>BEng, Shenzhen Technology University
-  #   social:
-  #     email: ditang0125@gmail.com
-  #     website: https://haokaiding.github.io/
-  #     scholar_userid: ikir1CUAAAAJ
-  #     github_username: HaokaiDing
-  #     linkedin_username: haokai-ding-a76a7232a
-
-  # - role: Visiting
-  #   name: Kaijie Yin
-  #   profile_url: https://rcl-group.github.io/authors/kaijie-yin/
-  #   image: people/kaijieyin.jpg
-  #   position: Visiting PhD Student<br>The University of Tokyo
+  - role: MSc
+    name: Shreya Shukla
+    image: people/shreyashukla.jpg
+    position: MSc Student<br>BTech, Indian Institute of Technology Jodhpur
+    social:
+      email: Shreya.Shukla@mbzuai.ac.ae
+      scholar_userid: VAB8C2oAAAAJ
+      github_username: shreyashukla2
+      linkedin_username: shreya-shukla-54b069205
 
   - role: Visiting
     name: Zuxing Lu
