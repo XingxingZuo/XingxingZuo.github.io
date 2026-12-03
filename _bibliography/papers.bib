@@ -1,5 +1,19 @@
 ---
 ---
+@article{lu2026emr,
+  title={<a name="lnk_lu2026emr"> EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands </a>},
+  author={Lu, Zuxing and Sun, Jinyi and Zhou, Han and Sun<sup>#</sup>, Changyin and <em><b>Zuo<sup>#</sup></b></em>, <em><b>Xingxing</b></em>},
+  journal={arXiv preprint arXiv:2612.03948},
+  year={2026},
+  abstract={Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods address a single domain and face a trade-off between speed and physical fidelity: fast retargeters ignore contact and collision geometry, whereas contact-aware optimizers run at a few frames per second. We present Efficient and High-Fidelity Motion Retargeting (EMR), a unified kinematic retargeting framework that efficiently solves all three tasks on a CPU. To avoid costly online mesh collision queries, EMR precomputes lightweight geometric proxies to construct compact linearized constraints and prunes them to maintain a fixed computational budget. Across six datasets, two humanoids, and two dexterous hands, EMR runs 8-600x faster than contact-aware baselines on a single CPU thread, cuts foot-penetration frames by 2.5-9.5 percentage points to zero, and, for dexterous manipulation, improves penetration-gated contact rates by 18-30 percentage points over the best contact-agnostic baseline, providing substantially higher-quality references for robot policy learning.},
+  abbr={lu2026emr},
+  arxiv={2612.03948},
+  video={https://youtu.be/x8dq0EiZ_So},
+  webpage={https://rcl-robotics.github.io/emr-project/},
+  code={https://github.com/Beat-in-our-hearts/EMR}
+}
+
+
 @article{liu2026suremap,
   title={<a name="lnk_2026liu_suremap"> SURE-Map: Self-Correcting Streaming Geometric Foundation Models </a>},
   author={Liu, Mingkai and Zhao<sup>#</sup>, Hao and <em><b>Zuo<sup>#</sup></b></em>, <em><b>Xingxing</b></em>},
