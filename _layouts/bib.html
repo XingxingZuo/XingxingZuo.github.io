@@ -66,6 +66,9 @@ https://github.com/Mayankm96/Mayankm96.github.io/blob/source/_layouts/bib.html -
 
       <span class="periodical">
       {% if entry.type == "article" %}
+        {% if entry.comments %}
+          {{entry.comments}}<br>
+        {% endif %}
         <em>{{entry.journal}}</em>
       {% elsif entry.type == "inproceedings" %}
         <em>{{entry.comments}}</em>
